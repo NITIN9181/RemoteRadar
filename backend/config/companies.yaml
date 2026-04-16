@@ -1,0 +1,45 @@
+# backend/config/companies.yaml
+# RemoteRadar - Target Company Quick Reference
+# Used for classifying companies found in job listings
+
+# Companies known to hire from India for remote roles
+india_friendly_companies:
+  - "hugging face"
+  - "weights and biases"
+  - "wandb"
+  - "scale ai"
+  - "cohere"
+  - "lightning ai"
+  - "stability ai"
+  - "gitlab"
+  - "automattic"
+  - "canonical"
+  - "zapier"
+  - "razorpay"
+  - "postman"
+  - "hasura"
+  - "supabase"
+  - "freshworks"
+  - "zerodha"
+  - "doist"
+  - "buffer"
+  - "remote.com"
+  - "toggl"
+  - "toptal"
+
+# YC-backed companies (generally remote-friendly)
+yc_companies:
+  - "openai"
+  - "scale ai"
+  - "cohere"
+  - "together ai"
+  - "replicate"
+  - "hugging face"
+
+# Red flag companies/patterns (scam indicators)
+suspicious_patterns:
+  - "training academy"
+  - "consultancy services"
+  - "placement services"
+  - "career boost"
+  - "hr solutions"

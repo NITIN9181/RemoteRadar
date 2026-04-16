@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Env variants
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.tox/
+.nosetests/
+nosetests.xml
+coverage/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Documentation
+docs/_build/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# Supabase
+supabase/.temp/
+.supabase/
+
+# Specific to RemoteRadar
+docker_data/
+backend/logs/ 
+frontend/.next/
+frontend/node_modules/
+
+# Agent/Collab (Optional: remove if you want to sync these)
+.agents/
+.kiro/
+.claude/
+.gemini/
+.code-review-graph/
+.opencode.json
+skills-lock.json
+
+# Tooling Specifics
+.cursor/
+.cursorrules
+.mcp.json
+.windsurfrules
+AGENTS.md
+CLAUDE.md
+GEMINI.md
